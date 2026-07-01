@@ -1,0 +1,7 @@
+node_modules/
+.idea/
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+supabase/.branches/
+supabase/.temp/
+.env
