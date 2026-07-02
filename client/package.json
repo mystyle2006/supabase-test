@@ -6,7 +6,12 @@
   "type": "module",
   "scripts": {
     "crud": "node crud.js",
-    "join": "node join.js"
+    "join": "node join.js",
+    "auth": "node auth-demo.js",
+    "rls:owner": "node rls-owner-pattern.js",
+    "rls:public-write": "node rls-public-write-pattern.js",
+    "rls:admin": "node rls-admin-pattern.js",
+    "rls:on-off": "node rls-on-off-demo.js"
   },
   "keywords": [],
   "author": "",
