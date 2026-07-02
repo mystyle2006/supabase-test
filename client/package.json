@@ -11,7 +11,9 @@
     "rls:owner": "node rls-owner-pattern.js",
     "rls:public-write": "node rls-public-write-pattern.js",
     "rls:admin": "node rls-admin-pattern.js",
-    "rls:on-off": "node rls-on-off-demo.js"
+    "rls:on-off": "node rls-on-off-demo.js",
+    "storage:public": "node storage-public-bucket-demo.js",
+    "storage:private": "node storage-private-bucket-demo.js"
   },
   "keywords": [],
   "author": "",
